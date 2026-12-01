@@ -4,6 +4,8 @@
 
 Everything runs in your browser. Your image never leaves your computer. There is no server.
 
+Demo: https://hwajilguji-fixer.onrender.com/
+
 ## How it works
 
 The app inspects the image first, then picks a repair path for the damage it finds.
