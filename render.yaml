@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: hwajilguji-gachon
+    name: hwajilguji-fixer
     runtime: static
     buildCommand: >-
       npm install --global "$(node -p "require('./package.json').packageManager")" &&
